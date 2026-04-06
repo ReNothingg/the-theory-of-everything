@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Terrain
+  - Ground
+  - Cursor
+  - Topor
+  - Block
+  - CraftingTable
+  - Fuel
+  - Wood
+  - IronOre
+  - IronRaw
+  - Leaves
+  - Stone
+  - Rock
+  - Stick
+  - Coal
+  - CoalOre
+  - Bomb
+  - Cobblestone
+  - DiamondOre
+  - Dirt
+  - GoldOre
+  - Grass
+  - Gravel
+  - Sand
+  - Sulfur
+  - GunPowder
+  - SulfurOre
+  - 5000rub
+  - 1000rub
+  - 500rub
+  - 100rub
+  - 50rub
+  - 10rub
+  - Diamond
+  - GoldRaw
+  - Water
+  - Liquid
+  - Sword
+  - Slingshot
+  - Human
+  - Furnace
+  - FurnaceFire
+  - Iron
+  - Clay
+  - ClayRaw
+  - Pot
+  - ClayForm
+  - IronBar
+  - Bottle
+  - Ship
+  - Wheel
+  - Planks1
+  - Planks2
+  - Planks3
+  - Planks4
+  - IronBar2
+  - BatBox
+  - Motor
+  - Battery
+  - FullBattery
+  - RedstoneOre
+  - Redstone
+  - TallGrass
+  - Wheat
+  - Seed
+  - Farmland
+  - IronHoe
+  - TallWheat
+  - Flour
+  - Bun
+  - Bread
+  - Pan
+  - FlourBlock
+  - RailBlock
+  - Computer
+  - Trash
+  - UraniumOre
+  - Uranium
+  - Button
+  - UraniumRod
+  - BombNuke
+  - Melon
+  - MelonSlice
+  - SeedMelon
+  - Apple
+  - Pitta
+  - Pizza
+  - Tomato
+  - Salami
+  - Chick
+  - Chicken
+  - "Mj\xF6lnir"
+  - Elevator
+  - Backpack
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Parts
+  - Water
+  - UI
+  - Ground
+  - Rope
+  - Elevator
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

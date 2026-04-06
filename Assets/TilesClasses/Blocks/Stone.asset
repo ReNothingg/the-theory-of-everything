@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1da51469ae6f688429040c182095c273, type: 3}
+  m_Name: Stone
+  m_EditorClassIdentifier: 
+  tileName: Stone
+  tileSprites:
+  - {fileID: 21300000, guid: 78de9dbb48cf36c45b22542309429170, type: 3}
+  tileCol: {r: 0.50980395, g: 0.50980395, b: 0.50980395, a: 1}
+  isSolid: 1
+  layer: 1

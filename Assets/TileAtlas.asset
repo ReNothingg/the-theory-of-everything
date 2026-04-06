@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6066623c290c9c4495e4f96ec5f7535, type: 3}
+  m_Name: TileAtlas
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 83e3f74a9c1c0ae45aae21603fc8846d, type: 2}
+  - {fileID: 11400000, guid: d3319e9e48a62b844aa4fa20ecb35933, type: 2}
+  - {fileID: 11400000, guid: 8d58bb3d78174f3488171d825e287b9d, type: 2}
+  - {fileID: 11400000, guid: a702123c1afe1d042b3ab47b1c76cc4f, type: 2}
+  - {fileID: 11400000, guid: 712602a75fd1b6c409ab77513eec3df9, type: 2}
+  - {fileID: 11400000, guid: 447dff65760baf14ab7ee466582f717d, type: 2}
+  - {fileID: 11400000, guid: 8180675d9bfd94e4eaaaad66ad7036f9, type: 2}
+  - {fileID: 11400000, guid: e211f69e7c49c85468b00bc5c3e87ae1, type: 2}
+  - {fileID: 11400000, guid: d221c4b3f70bb024bba5946eb049b2d1, type: 2}
+  - {fileID: 11400000, guid: 23fb1d533da11ff4ea41a351cc7e58e9, type: 2}
+  - {fileID: 11400000, guid: d608ed73159ecfc4ba7e021f5973f6a5, type: 2}
+  - {fileID: 11400000, guid: bfc5bc05c5f63084f844bfda5b390fcb, type: 2}
+  - {fileID: 11400000, guid: 8a05fdaf3d8be3149b3ea0f0449d1861, type: 2}
+  - {fileID: 11400000, guid: 0d1998e81347b9049a84ed3067bf0cd9, type: 2}
+  - {fileID: 11400000, guid: b0ffd2de4fce6cd4786a3fd08717bd07, type: 2}
+  - {fileID: 11400000, guid: 4aec284d25e284a4ea3cedebf1504641, type: 2}
+  - {fileID: 11400000, guid: b9795b981fd53e14ba1e623695d2175e, type: 2}
+  - {fileID: 11400000, guid: a275a180c2b461c4c9187e95db2387b1, type: 2}
+  - {fileID: 11400000, guid: ade9d2f076be25340bced81178809a6c, type: 2}
+  tilesWalls:
+  - {fileID: 11400000, guid: b925670badf4458499f7025c0880232f, type: 2}
+  - {fileID: 11400000, guid: 7f070ac5121aaa84596c400fbfbc023c, type: 2}

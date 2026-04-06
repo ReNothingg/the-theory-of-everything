@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1da51469ae6f688429040c182095c273, type: 3}
+  m_Name: Gravel
+  m_EditorClassIdentifier: 
+  tileName: Gravel
+  tileSprites:
+  - {fileID: 21300000, guid: 2f2d1054ffce5a6468828b687910e163, type: 3}
+  tileCol: {r: 0.5803922, g: 0.54509807, b: 0.4862745, a: 1}
+  isSolid: 1
+  layer: 1
